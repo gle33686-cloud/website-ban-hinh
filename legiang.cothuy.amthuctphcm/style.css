@@ -1,0 +1,202 @@
+/* CÀI ĐẶT CHUNG */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf3;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    background-color: #fff3e0;
+    padding: 25px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.header-content img {
+    width: 130px;
+    height: auto;
+}
+
+.header-text {
+    text-align: center;
+}
+
+.header h1 {
+    color: #fdb8b3;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.header p {
+    color: #795548;
+    font-size: 17px;
+    margin: 0;
+}
+
+/* MENU */
+.navbar {
+    background-color: #faa7a7 !important;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+.navbar .nav-link:hover {
+    color: #ffd54f !important;
+}
+
+.dropdown-menu {
+    border-radius: 8px;
+}
+
+.dropdown-item:hover {
+    background-color: #ffe0b2;
+}
+
+/* CAROUSEL */
+.carousel-item img {
+    height: 480px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.carousel-caption {
+    bottom: 100px;
+}
+
+.carousel-caption h2 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* TIÊU ĐỀ */
+.section-title {
+    text-align: center;
+    color: #faa7a7;
+    font-weight: bold;
+    margin-bottom: 30px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #e67e22;
+}
+
+/* CARD */
+.food-card {
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.food-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card .card-title {
+    color: #faa7a7;
+    font-weight: bold;
+}
+
+/* TIN TỨC */
+.list-group-item {
+    padding: 20px;
+    border-left: 4px solid #e67e22;
+    margin-bottom: 10px;
+    border-radius: 6px !important;
+}
+
+.list-group-item h5 {
+    color: #faa7a7;
+    font-weight: bold;
+}
+
+.list-group-item:hover {
+    background-color: #fff0dc;
+}
+
+/* ĐỊA ĐIỂM */
+.location-box {
+    background-color: #ffe0b2;
+    padding: 30px 15px;
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.location-box:hover {
+    background-color: #ffcc80;
+    transform: scale(1.03);
+}
+
+.location-box h4 {
+    color: #faa7a7;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #faa7a7;
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 50px;
+}
+
+.footer h5 {
+    color: #ffcc80;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #ffcc80;
+}
+
+.footer hr {
+    border-color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .carousel-caption {
+        bottom: 20px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 24px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+}

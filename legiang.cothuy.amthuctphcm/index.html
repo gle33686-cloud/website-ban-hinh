@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ẩm Thực Sài Gòn</title>
+
+    <!-- Bootstrap 5 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. HEADER -->
+<header class="header">
+    <div class="container header-content">
+        <img src="image/logo.jpg" width="100%" alt="Logo">
+
+        <div class="header-text">
+            <h1>ẨM THỰC SÀI GÒN</h1>
+            <p>Khám phá hương vị đặc sắc của Thành phố Hồ Chí Minh</p>
+        </div>
+    </div>
+</header>
+
+<!-- 2. MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SAIGON FOOD</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Trang chủ</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                        data-bs-toggle="dropdown">Món ăn</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#sanpham">Món ăn truyền thống</a></li>
+                        <li><a class="dropdown-item" href="#sanpham">Món ăn đường phố</a></li>
+                        <li><a class="dropdown-item" href="#sanpham">Đặc sản Sài Gòn</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                        data-bs-toggle="dropdown">Địa điểm</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#diadiem">Quận 1</a></li>
+                        <li><a class="dropdown-item" href="#diadiem">Quận 5</a></li>
+                        <li><a class="dropdown-item" href="#diadiem">Quận 10</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                        data-bs-toggle="dropdown">Tin tức</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#tintuc">Ẩm thực mới</a></li>
+                        <li><a class="dropdown-item" href="#tintuc">Review món ngon</a></li>
+                        <li><a class="dropdown-item" href="#tintuc">Kinh nghiệm ăn uống</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gioithieu">Giới thiệu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#lienhe">Liên hệ</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- 3. CAROUSEL -->
+<div id="banner" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#banner"
+            data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#banner"
+            data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#banner"
+            data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="image/comtam.jpg"
+                class="d-block w-100" alt="Món ăn Việt Nam">
+            <div class="carousel-caption">
+                <h2>Hương vị Sài Gòn</h2>
+                <p>Thiên đường ẩm thực giữa lòng thành phố</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="image/sg.jpg"
+                class="d-block w-100" alt="Ẩm thực đường phố">
+            <div class="carousel-caption">
+                <h2>Ẩm thực đường phố</h2>
+                <p>Đậm đà hương vị, khó quên trong lòng thực khách</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="image/images.jpg"
+                class="d-block w-100" alt="Món ngon">
+            <div class="carousel-caption">
+                <h2>Khám phá món ngon</h2>
+                <p>Mỗi món ăn là một câu chuyện văn hóa</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button"
+        data-bs-target="#banner" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+        data-bs-target="#banner" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- 4. GIỚI THIỆU -->
+<section class="container my-5" id="gioithieu">
+    <h2 class="section-title">KHÁM PHÁ ẨM THỰC SÀI GÒN</h2>
+    <p class="text-center">
+        Thành phố Hồ Chí Minh không chỉ nổi tiếng với sự năng động
+        mà còn là nơi hội tụ nền ẩm thực phong phú. Từ những món ăn
+        truyền thống đến các món ăn đường phố hấp dẫn, tất cả tạo nên
+        nét đặc trưng riêng của Sài Gòn.
+    </p>
+</section>
+
+<!-- 5. SẢN PHẨM / MÓN ĂN -->
+<section class="container my-5" id="sanpham">
+    <h2 class="section-title">MÓN NGON NỔI TIẾNG</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card food-card">
+                <img src="image/pho.jpeg"
+                    class="card-img-top" alt="Phở">
+                <div class="card-body">
+                    <h5 class="card-title">Phở Việt Nam</h5>
+                    <p class="card-text">Món ăn truyền thống với nước dùng thơm ngon, đậm đà.</p>
+                    <a href="#" class="btn btn-danger">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card food-card">
+                <img src="image/banhmi.jpg"
+                    class="card-img-top" alt="Bánh mì">
+                <div class="card-body">
+                    <h5 class="card-title">Bánh mì Sài Gòn</h5>
+                    <p class="card-text">Giòn rụm, thơm ngon với nhiều loại nhân hấp dẫn.</p>
+                    <a href="#" class="btn btn-danger">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card food-card">
+                <img src="image/hutieu.jpg"
+                    class="card-img-top" alt="Hủ tiếu">
+                <div class="card-body">
+                    <h5 class="card-title">Hủ tiếu Nam Vang</h5>
+                    <p class="card-text">Sự kết hợp hài hòa giữa sợi hủ tiếu và nước lèo.</p>
+                    <a href="#" class="btn btn-danger">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card food-card">
+                <img src="image/goicuon.jpg"
+                    class="card-img-top" alt="Gỏi cuốn">
+                <div class="card-body">
+                    <h5 class="card-title">Gỏi cuốn</h5>
+                    <p class="card-text">Món ăn thanh mát với rau sống, tôm và thịt.</p>
+                    <a href="#" class="btn btn-danger">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card food-card">
+                <img src="image/hiendai.jpg"
+                    class="card-img-top" alt="Pizza">
+                <div class="card-body">
+                    <h5 class="card-title">Ẩm thực hiện đại</h5>
+                    <p class="card-text">Sài Gòn còn có nhiều món ăn quốc tế hấp dẫn.</p>
+                    <a href="#" class="btn btn-danger">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card food-card">
+                <img src="image/ngot.jpg"
+                    class="card-img-top" alt="Bánh ngọt">
+                <div class="card-body">
+                    <h5 class="card-title">Bánh ngọt</h5>
+                    <p class="card-text">Những món tráng miệng thơm ngon, bắt mắt.</p>
+                    <a href="#" class="btn btn-danger">Xem thêm</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- 6. TIN TỨC 5 ROWS -->
+<section class="container my-5" id="tintuc">
+    <h2 class="section-title">TIN TỨC ẨM THỰC</h2>
+
+    <div class="list-group">
+
+        <a href="#" class="list-group-item list-group-item-action">
+            <h5> Khám phá những quán phở ngon tại Sài Gòn</h5>
+            <p class="mb-0">Những địa điểm thưởng thức phở hấp dẫn dành cho thực khách.</p>
+        </a>
+
+        <a href="#" class="list-group-item list-group-item-action">
+            <h5> Bánh mì Sài Gòn – Món ăn đường phố nổi tiếng</h5>
+            <p class="mb-0">Tìm hiểu nét đặc sắc của món bánh mì truyền thống.</p>
+        </a>
+
+        <a href="#" class="list-group-item list-group-item-action">
+            <h5> Top món ăn không thể bỏ qua khi đến Quận 5</h5>
+            <p class="mb-0">Khám phá thiên đường ẩm thực người Hoa.</p>
+        </a>
+
+        <a href="#" class="list-group-item list-group-item-action">
+            <h5> Những món giải khát được yêu thích tại Sài Gòn</h5>
+            <p class="mb-0">Các món nước mát lạnh cho những ngày nắng nóng.</p>
+        </a>
+
+        <a href="#" class="list-group-item list-group-item-action">
+            <h5> Văn hóa ăn vặt của giới trẻ Thành phố Hồ Chí Minh</h5>
+            <p class="mb-0">Những món ăn vặt hấp dẫn và độc đáo.</p>
+        </a>
+
+    </div>
+</section>
+
+<!-- 7. ĐỊA ĐIỂM -->
+<section class="container my-5" id="diadiem">
+    <h2 class="section-title">ĐỊA ĐIỂM ĂN UỐNG NỔI BẬT</h2>
+
+    <div class="row text-center g-3">
+        <div class="col-md-4">
+            <div class="location-box">
+                <h4>Quận 1</h4>
+                <p>Nhiều nhà hàng, quán ăn và món ngon đường phố.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="location-box">
+                <h4>Quận 5</h4>
+                <p>Thiên đường ẩm thực mang đậm văn hóa người Hoa.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="location-box">
+                <h4>Quận 10</h4>
+                <p>Nổi tiếng với nhiều khu ăn vặt và món ngon bình dân.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 8. FOOTER 4 CỘT -->
+<footer class="footer" id="lienhe">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-3">
+                <h5>ẨM THỰC SÀI GÒN</h5>
+                <p>Khám phá và trải nghiệm những món ăn đặc sắc tại TP.HCM.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>LIÊN KẾT</h5>
+                <p><a href="#">Trang chủ</a></p>
+                <p><a href="#sanpham">Món ăn</a></p>
+                <p><a href="#tintuc">Tin tức</a></p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>LIÊN HỆ</h5>
+                <p>Địa chỉ: TP. Hồ Chí Minh</p>
+                <p>Email: amthucsaigon@gmail.com</p>
+                <p>Điện thoại: 0123 456 789</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>THÔNG TIN HỌC SINH</h5>
+                <p>Họ tên: Võ Hoàng Lê Giang</p>
+                <p>Lớp: Web13B2</p>
+                <p>Ngành: Thiết kế và quản lý web</p>
+            </div>
+
+
+        </div>
+
+        <hr>
+        <p class="text-center mb-0">
+            © 2026 Ẩm Thực Sài Gòn - Website học tập 
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+
+</body>
+</html>
