@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cha Eun Woo Collection</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #fffafa;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+
+.navbar {
+    background: white;
+    padding: 12px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.navbar-brand {
+    margin-right: auto;
+}
+
+.nav-link {
+    color: #333 !important;
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #e5345b !important;
+}
+
+
+.banner {
+    margin-top: 25px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.banner .carousel-item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.banner-text {
+    position: absolute;
+    bottom: 35px;
+    left: 35px;
+    color: white;
+    text-shadow: 1px 2px 5px #333;
+    z-index: 2;
+}
+
+
+.collection-title {
+    text-align: center;
+    margin: 45px 0 10px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #e5345b;
+}
+
+.collection-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+
+.filter-button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.btn-filter {
+    border: 1px solid #e5345b;
+    background: white;
+    color: #e5345b;
+    padding: 9px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn-filter:hover,
+.btn-filter.active {
+    background: #e5345b;
+    color: white;
+}
+
+
+.product-card {
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center 15%;
+}
+
+.product-card .card-body {
+    padding: 15px;
+}
+
+.product-card h5 {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.product-card p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #e5345b;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.btn-detail {
+    width: 100%;
+    background: #e5345b;
+    color: white;
+    border: none;
+    padding: 9px;
+    border-radius: 7px;
+}
+
+.btn-detail:hover {
+    background: #c91e45;
+    color: white;
+}
+
+
+.detail-box {
+    margin-top: 35px;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.10);
+}
+
+.detail-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 12px;
+}
+
+
+.modal-content {
+    border: none;
+    border-radius: 15px;
+}
+
+.modal-header {
+    background: #fff0f3;
+}
+
+.modal-title {
+    font-weight: bold;
+    color: #e5345b;
+}
+
+.modal-product-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.btn-buy {
+    background: #e5345b;
+    color: white;
+    border: none;
+}
+
+.btn-buy:hover {
+    background: #c91e45;
+    color: white;
+}
+
+.btn-confirm {
+    background: #e5345b;
+    color: white;
+}
+
+
+footer {
+    margin-top: 60px;
+    background: #292929;
+    color: white;
+    padding: 35px 0;
+}
+
+footer h5 {
+    color: #ff829b;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+    .banner .carousel-item img {
+        height: 250px;
+    }
+
+    .detail-img {
+        height: 300px;
+    }
+
+    .product-card img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-card img {
+        height: 180px;
+    }
+
+    .product-card h5 {
+        font-size: 14px;
+    }
+
+    .product-card .card-body {
+        padding: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+
+    <a class="navbar-brand" href="?">
+        <img src="congchua.jpg" class="logo" alt="Logo">
+    </a>
+
+    <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="?">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#collection">Sản phẩm</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#about">Giới thiệu</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">Liên hệ</a>
+            </li>
+        </ul>
+    </div>
+
+</div>
+</nav>
+
+<div class="container">
+
+
+<div id="homePage">
+
+
+<div id="bannerCarousel" class="carousel slide banner" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="OIP (3).webp" alt="Cha Eun Woo">
+            <div class="banner-text">
+                <h2>CHA EUN WOO COLLECTION</h2>
+                <p>Discover Your Favorite Collection</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="banner.webp" onerror="this.src='chaeunwo.jpg'" alt="Cha Eun Woo">
+            <div class="banner-text">
+                <h2>CHA EUN WOO COLLECTION</h2>
+                <p>Discover Your Favorite Collection</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="chacha.jpg" alt="Cha Eun Woo">
+            <div class="banner-text">
+                <h2>CHA EUN WOO COLLECTION</h2>
+                <p>Discover Your Favorite Collection</p>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+
+<section id="collection">
+
+<h2 class="collection-title">NEW COLLECTION</h2>
+<p class="collection-description">
+    Khám phá bộ sưu tập hình ảnh Cha Eun Woo
+</p>
+
+<div class="filter-button-group">
+    <button class="btn-filter active" onclick="filterProducts('all',this)">All</button>
+    <button class="btn-filter" onclick="filterProducts('best',this)">Best Sellers</button>
+    <button class="btn-filter" onclick="filterProducts('featured',this)">Featured</button>
+    <button class="btn-filter" onclick="filterProducts('new',this)">New Arrival</button>
+</div>
+
+
+<div class="row g-4" id="product-list">
+
+
+<div class="col-6 col-md-3 product-item" data-category="best">
+<div class="card product-card" onclick="showProduct(0)">
+<img src="chaeunwo.jpg" alt="Cha Eun Woo">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Korean Actor & Singer</p>
+<div class="price">150.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="featured">
+<div class="card product-card" onclick="showProduct(1)">
+<img src="OIP (1).webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Beautiful Collection</p>
+<div class="price">160.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="new">
+<div class="card product-card" onclick="showProduct(2)">
+<img src="OIP (2).webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Pink Collection</p>
+<div class="price">170.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+<div class="col-6 col-md-3 product-item" data-category="best">
+<div class="card product-card" onclick="showProduct(3)">
+<img src="download.webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Fashion Collection</p>
+<div class="price">150.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="featured">
+<div class="card product-card" onclick="showProduct(4)">
+<img src="woo.webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Basketball Collection</p>
+<div class="price">180.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="new">
+<div class="card product-card" onclick="showProduct(5)">
+<img src="chawo.webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Elegant Collection</p>
+<div class="price">160.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="best">
+<div class="card product-card" onclick="showProduct(6)">
+<img src="OIP (3).webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Portrait Collection</p>
+<div class="price">150.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="featured">
+<div class="card product-card" onclick="showProduct(7)">
+<img src="chaun.webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Special Collection</p>
+<div class="price">190.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="new">
+<div class="card product-card" onclick="showProduct(8)">
+<img src="chacha.jpg" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Premium Collection</p>
+<div class="price">200.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="best">
+<div class="card product-card" onclick="showProduct(9)">
+<img src="chaeunwo.jpg" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Lovely Collection</p>
+<div class="price">150.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="featured">
+<div class="card product-card" onclick="showProduct(10)">
+<img src="OIP (1).webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Classic Collection</p>
+<div class="price">180.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+
+<div class="col-6 col-md-3 product-item" data-category="new">
+<div class="card product-card" onclick="showProduct(11)">
+<img src="OIP (2).webp" alt="">
+<div class="card-body">
+<h5>Cha Eun Woo </h5>
+<p>Limited Collection</p>
+<div class="price">220.000đ</div>
+<button class="btn btn-detail mt-2">Xem chi tiết</button>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+
+<section id="about" class="text-center py-5">
+<h2 class="collection-title">ABOUT US</h2>
+<p>Welcome to Cha Eun Woo Collection!</p>
+<p>Discover beautiful and special collections.</p>
+</section>
+
+</div>
+
+
+<div id="detailPage" style="display:none;">
+    <div class="detail-box">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6">
+                <img id="detailImage" class="detail-img" src="" alt="">
+            </div>
+            <div class="col-md-6">
+                <h2 id="detailName" class="fw-bold mb-2"></h2>
+                <p id="detailDescription" class="text-secondary"></p>
+                <h3 class="price mb-4" id="detailPrice"></h3>
+                <button class="btn btn-buy btn-lg w-100 mb-3" onclick="buyProduct()">Mua ngay</button>
+                <button class="btn btn-outline-secondary w-100" onclick="goHome()">Quay lại trang chủ</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+<footer id="contact">
+<div class="container">
+<div class="row">
+<div class="col-md-4">
+<h5>CHA EUN WOO</h5>
+<p>Korean Actor & Singer</p>
+<p>Member of ASTRO</p>
+</div>
+
+<div class="col-md-4">
+<h5>INFORMATION</h5>
+<p>New Collection</p>
+<p>Best Sellers</p>
+<p>Featured Products</p>
+</div>
+
+<div class="col-md-4">
+<h5>THÔNG TIN HỌC SINH</h5>
+<p>Họ và tên:Võ Hoàng Lê Giang</p>
+<p>Lớp:Web13B2</p>
+</div>
+</div>
+
+<hr>
+<p class="text-center">© 2026 Cha Eun Woo Collection</p>
+</div>
+</footer>
+
+
+
+<div class="modal fade" id="confirmModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Xác nhận mua hàng</h5>
+<button type="button" class="btn-close"
+data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body text-center">
+<h5>Bạn có chắc chắn muốn mua sản phẩm này không?</h5>
+<p id="confirmProduct" class="text-secondary"></p>
+</div>
+
+<div class="modal-footer justify-content-center">
+
+<button type="button" class="btn btn-secondary"
+data-bs-dismiss="modal">
+Hủy
+</button>
+
+<button type="button" class="btn btn-confirm"
+onclick="confirmOrder()">
+OK
+</button>
+
+</div>
+</div>
+</div>
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+
+const products = [
+    {name:"Cha Eun Woo 01", image:"chaeunwo.jpg", price:"150.000đ", description:"Korean Actor & Singer - Beautiful Collection"},
+    {name:"Cha Eun Woo 02", image:"OIP (1).webp", price:"160.000đ", description:"Beautiful Collection"},
+    {name:"Cha Eun Woo 03", image:"OIP (2).webp", price:"170.000đ", description:"Pink Collection"},
+    {name:"Cha Eun Woo 04", image:"download.webp", price:"150.000đ", description:"Fashion Collection"},
+    {name:"Cha Eun Woo 05", image:"woo.webp", price:"180.000đ", description:"Basketball Collection"},
+    {name:"Cha Eun Woo 06", image:"chawo.webp", price:"160.000đ", description:"Elegant Collection"},
+    {name:"Cha Eun Woo 07", image:"OIP (3).webp", price:"150.000đ", description:"Portrait Collection"},
+    {name:"Cha Eun Woo 08", image:"chaun.webp", price:"190.000đ", description:"Special Collection"},
+    {name:"Cha Eun Woo 09", image:"chacha.jpg", price:"200.000đ", description:"Premium Collection"},
+    {name:"Cha Eun Woo 10", image:"chaeunwo.jpg", price:"150.000đ", description:"Lovely Collection"},
+    {name:"Cha Eun Woo 11", image:"OIP (1).webp", price:"180.000đ", description:"Classic Collection"},
+    {name:"Cha Eun Woo 12", image:"OIP (2).webp", price:"220.000đ", description:"Limited Collection"}
+];
+
+let selectedProduct = null;
+
+
+function showProduct(index) {
+    const url = new URL(window.location.href);
+    url.searchParams.set("product", index);
+    window.location.href = url.toString();
+    
+}
+
+function goHome() {
+    const url = new URL(window.location.href);
+    url.searchParams.delete("product");
+    window.location.href = url.toString();
+}
+
+
+function buyProduct() {
+    if (!selectedProduct) return;
+
+    document.getElementById("confirmProduct").innerText =
+        selectedProduct.name + " - " + selectedProduct.price;
+
+    const confirmModal = new bootstrap.Modal(
+        document.getElementById("confirmModal")
+    );
+    confirmModal.show();
+}
+
+
+function confirmOrder() {
+    const confirmModal = bootstrap.Modal.getInstance(
+        document.getElementById("confirmModal")
+    );
+    if (confirmModal) confirmModal.hide();
+
+    alert("OK! Bạn đã đặt hàng thành công. Cảm ơn bạn!");
+}
+
+
+function filterProducts(category, button) {
+    const items = document.querySelectorAll(".product-item");
+
+    items.forEach(function(item) {
+        if (category === "all" ||
+            item.dataset.category === category) {
+            item.style.display = "";
+        } else {
+            item.style.display = "none";
+        }
+    });
+
+    document.querySelectorAll(".btn-filter").forEach(function(btn) {
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+}
+
+
+(function initDetailPage() {
+    const params = new URLSearchParams(window.location.search);
+    const index = Number(params.get("product"));
+
+    if (params.has("product") && !Number.isNaN(index) && products[index]) {
+        selectedProduct = products[index];
+        document.getElementById("homePage").style.display = "none";
+        document.getElementById("detailPage").style.display = "block";
+        document.getElementById("detailImage").src = selectedProduct.image;
+        document.getElementById("detailImage").alt = selectedProduct.name;
+        document.getElementById("detailName").innerText = selectedProduct.name;
+        document.getElementById("detailDescription").innerText = selectedProduct.description;
+        document.getElementById("detailPrice").innerText = selectedProduct.price;
+        document.title = selectedProduct.name + " - Cha Eun Woo Collection";
+    }
+})();
+
+</script>
+
+</body>
+</html>
